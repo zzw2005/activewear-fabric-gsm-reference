@@ -1,0 +1,16 @@
+{
+  "reference_width_cm": 160,
+  "default_cutting_allowance_pct": 8,
+  "standard_roll_weight_kg": 28,
+  "live_calculator": "https://www.gzmaoxing.com/en/tools/fabric-consumption-calculator/",
+  "garments": [
+    {"garment": "yoga_leggings", "base_meters": 1.20, "recommended_gsm": "220-260"},
+    {"garment": "biker_shorts", "base_meters": 0.75, "recommended_gsm": "220-260"},
+    {"garment": "sports_bra", "base_meters": 0.55, "recommended_gsm": "215-250"},
+    {"garment": "one_piece_swimsuit", "base_meters": 0.85, "recommended_gsm": "180-210"},
+    {"garment": "bikini_set", "base_meters": 0.50, "recommended_gsm": "180-210"},
+    {"garment": "sun_protection_hoodie", "base_meters": 1.55, "recommended_gsm": "130-170"},
+    {"garment": "long_sleeve_rash_guard", "base_meters": 1.45, "recommended_gsm": "170-200"},
+    {"garment": "yoga_flares", "base_meters": 1.45, "recommended_gsm": "220-260"}
+  ]
+}

@@ -1,0 +1,35 @@
+# Activewear Fabric GSM, Composition & Knit Reference Dataset
+
+Open technical reference tables (Markdown + CSV + JSON) for activewear brands, apparel designers, and textile sourcing teams working with weft-knit nylon-spandex and polyester-spandex fabrics.
+
+> **Interactive Calculators & Full Guides (Free, No Signup):**
+> - [Interactive Knit Fabric GSM Chart (120–320 GSM)](https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/)
+> - [GSM to oz/yd² & Fabric Meters per Kg Converter](https://www.gzmaoxing.com/en/tools/gsm-to-oz-converter/)
+> - [Activewear Fabric Consumption Calculator](https://www.gzmaoxing.com/en/tools/fabric-consumption-calculator/)
+> - [Complete Activewear & Swimwear Fabric Guides (32+ Technical Topics)](https://www.gzmaoxing.com/en/guides/)
+
+## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
+
+| GSM Range | oz/yd² | Typical Yield (160 cm) | Recommended Knit Structure | Primary Applications |
+| --- | --- | --- | --- | --- |
+| 120–160 GSM | 3.5–4.7 | 3.9–5.2 m/kg | Fine-gauge Single Jersey / Air Mesh | Sun-protection hoodies, ice-silk cooling tops, swimwear linings |
+| 165–205 GSM | 4.9–6.0 | 3.0–3.8 m/kg | Swim Single Jersey / Light Interlock | Bikinis, one-piece swimsuits, rash guards, second-skin base layers |
+| 215–260 GSM | 6.3–7.7 | 2.4–2.9 m/kg | Double-Face Interlock (75/25 or 80/20) | Squat-proof yoga leggings, biker shorts, sports bras, pilates sets |
+| 265–320 GSM | 7.8–9.4 | 1.9–2.3 m/kg | Heavy / Brushed Double-Face Interlock | High-compression tights, cold-weather brushed running leggings |
+
+## Fiber Ratio Reference
+
+| Ratio | Primary Characteristics | Best Applications | Detailed Guide |
+| --- | --- | --- | --- |
+| 88/12 to 85/15 | Airy, lightweight, fast drying | Sun hoodies, fishing shirts, summer tees | [Spandex Percentage Guide](https://www.gzmaoxing.com/blog/spandex-percentage-guide-10-15-20-25-percent/) |
+| 80/20 | Balanced 4-way recovery, easy sewing | Swimwear, rash guards, all-around activewear | [80/20 vs 75/25 Nylon Spandex](https://www.gzmaoxing.com/en/guides/80-20-vs-75-25-nylon-spandex/) |
+| 75/25 | High snap-back, dense sculpting hold | Studio yoga leggings, supportive sports bras | [Best GSM for Yoga Leggings](https://www.gzmaoxing.com/blog/best-gsm-for-yoga-leggings-complete-guide/) |
+
+## Files Included
+
+- `gsm-zones.csv` — Machine-readable GSM zones, oz/yd², yield ranges, and garment uses.
+- `garment-consumption.json` — Standard adult activewear yardage benchmarks at 160 cm width.
+
+## License
+
+MIT License — open technical reference compiled with [Maoxing Textile Dyeing](https://www.gzmaoxing.com/en/).
