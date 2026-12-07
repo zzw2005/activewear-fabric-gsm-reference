@@ -6,7 +6,10 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [Interactive Knit Fabric GSM Chart (120–320 GSM)](https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/)
 > - [GSM to oz/yd² & Fabric Meters per Kg Converter](https://www.gzmaoxing.com/en/tools/gsm-to-oz-converter/)
 > - [Activewear Fabric Consumption Calculator](https://www.gzmaoxing.com/en/tools/fabric-consumption-calculator/)
-> - [Complete Activewear & Swimwear Fabric Guides (32+ Technical Topics)](https://www.gzmaoxing.com/en/guides/)
+> - [Fabric Roll Volume (CBM) & 20GP/40HQ Container Calculator](https://www.gzmaoxing.com/en/tools/fabric-roll-cbm-calculator/)
+> - [4-Way Stretch % & Negative Ease Pattern Calculator](https://www.gzmaoxing.com/en/tools/stretch-percentage-negative-ease-calculator/)
+> - [Fabric Shrinkage % & Pattern Cutting Allowance Calculator](https://www.gzmaoxing.com/en/tools/fabric-shrinkage-calculator/)
+> - [Complete Activewear & Swimwear Fabric Guides (50 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
