@@ -34,6 +34,13 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 - `gsm-zones.csv` — Machine-readable GSM zones, oz/yd², yield ranges, and garment uses.
 - `garment-consumption.json` — Standard adult activewear yardage benchmarks at 160 cm width.
 
+## Sourcing & Quality Verification References
+
+- [22 In-Stock Activewear & Swimwear Fabric Catalog (Zero-MOQ Stock Colors)](https://www.gzmaoxing.com/en/products/)
+- [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
+- [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
+- [Mill Technical Facts & Export Terms (EXW / FOB Nansha)](https://www.gzmaoxing.com/en/facts/)
+
 ## License
 
-MIT License — open technical reference compiled with [Maoxing Textile Dyeing](https://www.gzmaoxing.com/en/).
+MIT License — open technical reference compiled with [Maoxing Textile — Wholesale Nylon-Spandex & Stretch Knit Mill](https://www.gzmaoxing.com/en/).
