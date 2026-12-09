@@ -2,6 +2,8 @@
 
 Open technical reference tables (Markdown + CSV + JSON) for activewear brands, apparel designers, and textile sourcing teams working with weft-knit nylon-spandex and polyester-spandex fabrics.
 
+> **Interactive Web Page (`index.html`, GitHub Pages-ready):** [https://zzw2005.github.io/activewear-fabric-gsm-reference/](https://zzw2005.github.io/activewear-fabric-gsm-reference/)
+>
 > **Interactive Calculators & Full Guides (Free, No Signup):**
 > - [Interactive Knit Fabric GSM Chart (120–320 GSM)](https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/)
 > - [GSM to oz/yd² & Fabric Meters per Kg Converter](https://www.gzmaoxing.com/en/tools/gsm-to-oz-converter/)
