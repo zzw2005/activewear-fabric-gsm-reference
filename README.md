@@ -11,7 +11,8 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [Fabric Shrinkage % & Pattern Cutting Allowance Calculator](https://www.gzmaoxing.com/en/tools/fabric-shrinkage-calculator/)
 > - [4-Point Fabric Inspection Score Calculator (ASTM D5430)](https://www.gzmaoxing.com/en/tools/fabric-4-point-inspection-calculator/)
 > - [DTF & Sublimation Heat Press Settings Calculator](https://www.gzmaoxing.com/en/tools/heat-press-sublimation-calculator/)
-> - [Complete Activewear & Swimwear Fabric Guides (80 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
+> - [Squat-Proof Legging Opacity & Shade Sheer-Risk Calculator](https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/)
+> - [Complete Activewear & Swimwear Fabric Guides (90 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
@@ -38,6 +39,10 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 ## Sourcing & Quality Verification References
 
 - [22 In-Stock Activewear & Swimwear Fabric Catalog (Zero-MOQ Stock Colors)](https://www.gzmaoxing.com/en/products/)
+- [Best Colors to Prevent Sheerness in Leggings (Shade & GSM Guide)](https://www.gzmaoxing.com/en/guides/best-colors-to-prevent-sheerness-in-leggings/)
+- [Nylon-Spandex Activewear Fabric GSM Guide by Garment Type](https://www.gzmaoxing.com/en/guides/nylon-spandex-activewear-fabric-gsm-by-garment/)
+- [Activewear Fabric Lab Test Checklist for Brands](https://www.gzmaoxing.com/en/guides/activewear-fabric-lab-test-requirements-brands/)
+- [Free-Cut (Raw-Edge) Activewear Fabric Guide](https://www.gzmaoxing.com/en/guides/free-cut-raw-edge-activewear-fabric-guide/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [Mill Technical Facts & Export Terms (EXW / FOB Nansha)](https://www.gzmaoxing.com/en/facts/)
