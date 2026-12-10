@@ -15,7 +15,8 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [DTF & Sublimation Heat Press Settings Calculator](https://www.gzmaoxing.com/en/tools/heat-press-sublimation-calculator/)
 > - [Squat-Proof Legging Opacity & Shade Sheer-Risk Calculator](https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/)
 > - [Dye Lot, Lab-Dip & Delta E (ΔE) Commercial Shade Checker](https://www.gzmaoxing.com/en/tools/dye-lot-lab-dip-delta-e-checker/)
-> - [Complete Activewear & Swimwear Fabric Guides (100 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
+> - [Swimwear, Chlorine-Resistance & UPF 50+ Fabric Selector](https://www.gzmaoxing.com/en/tools/swimwear-chlorine-uv-fabric-selector/)
+> - [Complete Activewear & Swimwear Fabric Guides (110 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
@@ -49,6 +50,12 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 - [Fabric Head-End vs Bulk Shade-Off in Activewear Dyeing](https://www.gzmaoxing.com/en/guides/head-end-vs-bulk-shade-off-fabric-dyeing/)
 - [How to Approve a Fabric Lab-Dip Under D65 & TL84 Lightboxes](https://www.gzmaoxing.com/en/guides/how-to-approve-fabric-lab-dip-d65-tl84-lightbox/)
 - [In-Stock Zero-MOQ Fabric vs Custom 150 kg/Color Dyeing](https://www.gzmaoxing.com/en/guides/in-stock-activewear-fabric-vs-custom-knitting-moq/)
+- [Chlorine-Resistant Swimwear Fabric Guide (Pool vs Resort)](https://www.gzmaoxing.com/en/guides/chlorine-resistant-swimwear-fabric-guide/)
+- [Rash Guard UPF 50+ Fabric & GSM Selection Guide](https://www.gzmaoxing.com/en/guides/rash-guard-upf-50-fabric-gsm-guide/)
+- [Compression Base-Layer Fabric Specs (75/25 Elastane & GSM)](https://www.gzmaoxing.com/en/guides/compression-base-layer-fabric-spec-guide/)
+- [Activewear Pilling & Martindale Test Guide (ISO 12945-2)](https://www.gzmaoxing.com/en/guides/activewear-fabric-pilling-martindale-test-guide/)
+- [Stretch Fabric Colorfastness: Sweat, Wash & Rubbing ISO](https://www.gzmaoxing.com/en/guides/stretch-fabric-colorfastness-sweat-rubbing-iso/)
+- [7-Step Activewear Fabric Swatch Evaluation Checklist](https://www.gzmaoxing.com/en/guides/activewear-fabric-swatch-card-evaluation-checklist/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [Mill Technical Facts & Export Terms (EXW / FOB Nansha)](https://www.gzmaoxing.com/en/facts/)
