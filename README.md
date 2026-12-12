@@ -17,7 +17,8 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [Dye Lot, Lab-Dip & Delta E (ΔE) Commercial Shade Checker](https://www.gzmaoxing.com/en/tools/dye-lot-lab-dip-delta-e-checker/)
 > - [Swimwear, Chlorine-Resistance & UPF 50+ Fabric Selector](https://www.gzmaoxing.com/en/tools/swimwear-chlorine-uv-fabric-selector/)
 > - [Garments-Per-Roll & Marker Yield Calculator](https://www.gzmaoxing.com/en/tools/marker-yield-size-run-calculator/)
-> - [Complete Activewear & Swimwear Fabric Guides (120 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
+> - [Activewear Compression Level & Elastane Recovery Selector](https://www.gzmaoxing.com/en/tools/compression-level-gsm-selector/)
+> - [Complete Activewear & Swimwear Fabric Guides (130 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
@@ -62,6 +63,11 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 - [Peached vs Brushed vs Matte Interlock Leggings Guide](https://www.gzmaoxing.com/en/guides/peached-vs-brushed-vs-matte-nylon-spandex/)
 - [Summer vs Winter Activewear Fabric GSM Guide (140–300 GSM)](https://www.gzmaoxing.com/en/guides/activewear-fabric-gsm-for-summer-vs-winter/)
 - [Custom Activewear Knit & Dyeing Timeline (150 kg/Color MOQ)](https://www.gzmaoxing.com/en/guides/custom-knit-fabric-development-timeline-150kg/)
+- [Activewear Compression Fabric Guide: GSM, Elastane % & 25N Recovery](https://www.gzmaoxing.com/en/guides/compression-activewear-fabric-gsm-elastane-guide/)
+- [How to Read a CNAS / ILAC-MRA Fabric Lab Test Report](https://www.gzmaoxing.com/en/guides/cnas-ilac-mra-fabric-lab-test-report-buyer-guide/)
+- [Flatlock vs. 4-Thread Overlock Stitching on Nylon-Spandex Knits](https://www.gzmaoxing.com/en/guides/flatlock-vs-overlock-stitching-nylon-spandex/)
+- [Swimwear ISO 105 Colorfastness Testing: Sea Water & Chlorine](https://www.gzmaoxing.com/en/guides/swimwear-colorfastness-sea-water-chlorine-iso-105/)
+- [CNAS L10694 Third-Party ISO Lab Test Reports Hub (6601# / 6603# / 6604#)](https://www.gzmaoxing.com/en/lab-reports/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [Mill Technical Facts & Export Terms (EXW / FOB Nansha)](https://www.gzmaoxing.com/en/facts/)
