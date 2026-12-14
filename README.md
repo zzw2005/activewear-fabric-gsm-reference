@@ -19,7 +19,8 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [Garments-Per-Roll & Marker Yield Calculator](https://www.gzmaoxing.com/en/tools/marker-yield-size-run-calculator/)
 > - [Activewear Compression Level & Elastane Recovery Selector](https://www.gzmaoxing.com/en/tools/compression-level-gsm-selector/)
 > - [Fabric GSM Tolerance (±5%) & Roll Weight QC Checker](https://www.gzmaoxing.com/en/tools/fabric-gsm-tolerance-roll-weight-checker/)
-> - [Complete Activewear & Swimwear Fabric Guides (140 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
+> - [Stretch Fabric Needle, Thread & Stitch Selector](https://www.gzmaoxing.com/en/tools/stretch-fabric-needle-stitch-selector/)
+> - [Complete Activewear & Swimwear Fabric Guides (150 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
@@ -73,6 +74,10 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 - [Activewear Fabric Bursting Strength & Seam Integrity Guide](https://www.gzmaoxing.com/en/guides/activewear-fabric-seam-slippage-bursting-strength-guide/)
 - [Activewear Fabric Tech Pack Spec Sheet Template for Mills](https://www.gzmaoxing.com/en/guides/custom-activewear-fabric-tech-pack-specification-template/)
 - [Export Fabric Roll Packing & Moisture Protection Standard](https://www.gzmaoxing.com/en/guides/fabric-roll-core-packing-export-moisture-protection/)
+- [24-Hour Cutting-Room Stretch Fabric Relaxation SOP](https://www.gzmaoxing.com/en/guides/sportswear-fabric-cutting-room-relaxation-24-hours/)
+- [High-Rise Waistband Elastic Recovery & Anti-Roll Guide](https://www.gzmaoxing.com/en/guides/activewear-waistband-elastic-recovery-fabric-guide/)
+- [Bulk Activewear Fabric Pre-Shipment QC Checklist](https://www.gzmaoxing.com/en/guides/custom-activewear-fabric-bulk-qc-pre-shipment-inspection/)
+- [Swimwear PBT Polyester vs. Nylon-Spandex Pool Life](https://www.gzmaoxing.com/en/guides/swimwear-pbt-polyester-vs-nylon-spandex-pool-life/)
 - [CNAS L10694 Third-Party ISO Lab Test Reports Hub (6601# / 6603# / 6604#)](https://www.gzmaoxing.com/en/lab-reports/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
