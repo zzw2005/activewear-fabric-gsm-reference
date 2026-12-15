@@ -20,7 +20,8 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [Activewear Compression Level & Elastane Recovery Selector](https://www.gzmaoxing.com/en/tools/compression-level-gsm-selector/)
 > - [Fabric GSM Tolerance (±5%) & Roll Weight QC Checker](https://www.gzmaoxing.com/en/tools/fabric-gsm-tolerance-roll-weight-checker/)
 > - [Stretch Fabric Needle, Thread & Stitch Selector](https://www.gzmaoxing.com/en/tools/stretch-fabric-needle-stitch-selector/)
-> - [Complete Activewear & Swimwear Fabric Guides (150 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
+> - [Pilling, Snagging & Martindale Abrasion Selector](https://www.gzmaoxing.com/en/tools/fabric-pilling-snagging-abrasion-selector/)
+> - [Complete Activewear & Swimwear Fabric Guides (160 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
@@ -79,6 +80,11 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 - [Bulk Activewear Fabric Pre-Shipment QC Checklist](https://www.gzmaoxing.com/en/guides/custom-activewear-fabric-bulk-qc-pre-shipment-inspection/)
 - [Swimwear PBT Polyester vs. Nylon-Spandex Pool Life](https://www.gzmaoxing.com/en/guides/swimwear-pbt-polyester-vs-nylon-spandex-pool-life/)
 - [CNAS L10694 Third-Party ISO Lab Test Reports Hub (6601# / 6603# / 6604#)](https://www.gzmaoxing.com/en/lab-reports/)
+- [Martindale Abrasion & Pilling Test Guide for Activewear (ISO 12945-2 / 12947)](https://www.gzmaoxing.com/en/guides/martindale-abrasion-pilling-test-activewear-fabric/)
+- [ASTM D3939 Mace Snagging Test for Nylon-Spandex Knits](https://www.gzmaoxing.com/en/guides/mace-snagging-test-nylon-spandex-knit-fabric/)
+- [Double-Knit Interlock vs. Single Jersey for Leggings](https://www.gzmaoxing.com/en/guides/double-knit-interlock-vs-single-jersey-leggings/)
+- [Winter Thermal & Brushed Leggings Fabric Guide (240–300 GSM)](https://www.gzmaoxing.com/en/guides/best-fabric-for-winter-thermal-brushed-leggings/)
+- [7-Point A4 Fabric Swatch & Shade Card Audit Checklist](https://www.gzmaoxing.com/en/guides/activewear-fabric-swatch-card-sourcing-checklist/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
 - [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [Mill Technical Facts & Export Terms (EXW / FOB Nansha)](https://www.gzmaoxing.com/en/facts/)
