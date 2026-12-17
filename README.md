@@ -86,7 +86,9 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 - [Winter Thermal & Brushed Leggings Fabric Guide (240–300 GSM)](https://www.gzmaoxing.com/en/guides/best-fabric-for-winter-thermal-brushed-leggings/)
 - [7-Point A4 Fabric Swatch & Shade Card Audit Checklist](https://www.gzmaoxing.com/en/guides/activewear-fabric-swatch-card-sourcing-checklist/)
 - [Nylon 6 vs Nylon 66 & GSM Selection Guide](https://www.gzmaoxing.com/blog/nylon-6-vs-66-and-gsm-guide/)
-- [OEKO-TEX STANDARD 100 Class II Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
+- [Best Colors & Knit Specs to Stop Sheerness in Leggings](https://www.gzmaoxing.com/blog/best-colors-stop-sheerness-leggings-fabric/)
+- [PA6 vs. PA66 Nylon-Spandex Mill Sourcing & 28 kg Roll Guide](https://www.gzmaoxing.com/blog/pa6-vs-pa66-nylon-spandex-activewear-mill-guide/)
+- [OEKO-TEX STANDARD 100 Class II Dyeing Verification (Certificate BEMO 103199)](https://www.gzmaoxing.com/blog/oeko-tex-standard-100-class-ii-bemo-103199/)
 - [Mill Technical Facts & Export Terms (EXW / FOB Nansha)](https://www.gzmaoxing.com/en/facts/)
 
 ## License
