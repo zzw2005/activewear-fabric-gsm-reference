@@ -656,6 +656,25 @@
     "toolsEn": "https://www.gzmaoxing.com/en/tools/",
     "toolsZh": "https://www.gzmaoxing.com/fabric-tools/",
     "guidesEn": "https://www.gzmaoxing.com/en/guides/",
+    "fabricSelectionPdfEn": "https://www.gzmaoxing.com/en/guides/fabric-selection-guide/",
+    "applicationsEn": {
+      "nylonSpandex": "https://www.gzmaoxing.com/en/nylon-spandex-fabric/",
+      "yoga": "https://www.gzmaoxing.com/en/yoga-fabric/",
+      "swimwear": "https://www.gzmaoxing.com/en/swimwear-fabric/",
+      "sunProtection": "https://www.gzmaoxing.com/en/sun-protection-ice-silk-fabric/",
+      "runningFitness": "https://www.gzmaoxing.com/en/running-fitness-fabric/",
+      "fishingShirt": "https://www.gzmaoxing.com/en/fishing-shirt-fabric/",
+      "customPrinting": "https://www.gzmaoxing.com/en/custom-printing/"
+    },
+    "applicationsZh": {
+      "nylonSpandex": "https://www.gzmaoxing.com/nylon-spandex-fabric/",
+      "yoga": "https://www.gzmaoxing.com/yoga-fabric/",
+      "swimwear": "https://www.gzmaoxing.com/swimwear-fabric/",
+      "sunProtection": "https://www.gzmaoxing.com/sun-protection-ice-silk-fabric/",
+      "runningFitness": "https://www.gzmaoxing.com/running-fitness-fabric/",
+      "fishingShirt": "https://www.gzmaoxing.com/fishing-shirt-fabric/",
+      "customPrinting": "https://www.gzmaoxing.com/custom-printing/"
+    },
     "zhongdaGuideEn": "https://www.gzmaoxing.com/en/zhongda-fabric-market/",
     "zhongdaGuideZh": "https://www.gzmaoxing.com/zhongda-fabric-market/",
     "llmsZh": "https://www.gzmaoxing.com/llms.txt",
@@ -669,6 +688,12 @@
     "pillarArticles": [
       "https://www.gzmaoxing.com/blog/guangzhou-zhongda-nylon-spandex-fabric-supplier-guide-cnas-zero-moq/",
       "https://www.gzmaoxing.com/blog/guangzhou-zhongda-nylon-spandex-supplier-cnas-zero-moq-zh/",
+      "https://www.gzmaoxing.com/blog/bamboo-spandex-vs-nylon-spandex-activewear-fabric-guide/",
+      "https://www.gzmaoxing.com/blog/bamboo-spandex-vs-nylon-spandex-activewear-guide-zh/",
+      "https://www.gzmaoxing.com/blog/multi-color-zero-moq-activewear-fabric-6625-sourcing-guide/",
+      "https://www.gzmaoxing.com/blog/light-color-squat-proof-leggings-and-6625-colors-guide-zh/",
+      "https://www.gzmaoxing.com/blog/cycling-fabric-zoning-guide/",
+      "https://www.gzmaoxing.com/blog/cycling-fabric-zoning-guide-zh/",
       "https://www.gzmaoxing.com/blog/china-nylon-spandex-fabric-wholesale-zero-moq/",
       "https://www.gzmaoxing.com/blog/swimwear-fabric-manufacturer-china-chlorine-lining-guide/",
       "https://www.gzmaoxing.com/blog/verify-oeko-tex-class-2-cnas-lab-reports-fabric-mill/",
