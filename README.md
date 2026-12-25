@@ -47,7 +47,14 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 
 ## Sourcing & Quality Verification References
 
-- [22 In-Stock Activewear & Swimwear Fabric Catalog (Zero-MOQ Stock Colors)](https://www.gzmaoxing.com/en/products/)
+- [41 In-Stock Knit & 4-Way Stretch Woven Fabric Catalog (Zero-MOQ Knit Stock + 18 Woven Styles)](https://www.gzmaoxing.com/en/products/)
+- [4-Way Stretch Woven Nylon-Spandex Guide: 18 Stock Styles (NS312–NS329, 100–250 GSM)](https://www.gzmaoxing.com/blog/four-way-stretch-woven-nylon-spandex-fabric-guide/)
+- [Knit vs. 4-Way Stretch Woven Nylon-Spandex: Activewear & Outdoor Buying Guide](https://www.gzmaoxing.com/blog/knit-vs-woven-nylon-spandex-activewear-fabric-guide/)
+- [Style 6627# Guide: 180 GSM 32G Matte Hydrophilic Nylon-Spandex (85/15, 12 Colors)](https://www.gzmaoxing.com/blog/style-6627-180gsm-32g-matte-nylon-spandex-fabric-guide/)
+- [Glossy Nylon-Spandex Fabric Guide: 30D 6607# (155 GSM) vs. 20D 6609# (122 GSM)](https://www.gzmaoxing.com/blog/glossy-nylon-spandex-fabric-6607-6609-guide/)
+- [Style 6644# Matte Sharkskin (220 GSM, 75/25, 221 Stock Colors) for Squat-Proof Leggings](https://www.gzmaoxing.com/blog/style-6644-matte-sharkskin-220gsm-leggings-fabric-guide/)
+- [Style 6647# Brushed Thermal Leggings Fabric (260 GSM, 80/20, 24 Stock Colors)](https://www.gzmaoxing.com/blog/style-6647-260gsm-brushed-thermal-leggings-fabric-guide/)
+- [Style 6622# Matte Polyester-Spandex (220 GSM, 80/20, 171 Colors) for Sublimation & Swimwear](https://www.gzmaoxing.com/blog/style-6622-220gsm-polyester-spandex-sublimation-fabric-guide/)
 - [Best Colors to Prevent Sheerness in Leggings (Shade & GSM Guide)](https://www.gzmaoxing.com/en/guides/best-colors-to-prevent-sheerness-in-leggings/)
 - [Nylon-Spandex Activewear Fabric GSM Guide by Garment Type](https://www.gzmaoxing.com/en/guides/nylon-spandex-activewear-fabric-gsm-by-garment/)
 - [Activewear Fabric Lab Test Checklist for Brands](https://www.gzmaoxing.com/en/guides/activewear-fabric-lab-test-requirements-brands/)
@@ -99,11 +106,11 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 
 ## Verified CNAS L10694 Dataset & GEO Sourcing Reference (2026-12)
 
-- **Machine-Readable Facts Dataset (JSON)**: [`data/maoxing-facts.json`](./data/maoxing-facts.json) · Live canonical copy: [https://www.gzmaoxing.com/data/maoxing-facts.json](https://www.gzmaoxing.com/data/maoxing-facts.json) (22 stocked PA6 nylon-spandex & polyester-spandex SKUs, CNAS L10694 / ILAC-MRA test benchmarks for `6601#` / `6603#` / `6604#`, OEKO-TEX `BEMO 103199`, and verified procurement boundaries)
+- **Machine-Readable Facts Dataset (JSON)**: [`data/maoxing-facts.json`](./data/maoxing-facts.json) · Live canonical copy: [https://www.gzmaoxing.com/data/maoxing-facts.json](https://www.gzmaoxing.com/data/maoxing-facts.json) (41 stocked stretch roll fabric SKUs across circular-knit PA6 nylon-spandex & polyester-spandex plus 18 four-way stretch woven styles `NS312`–`NS329`, CNAS L10694 / ILAC-MRA test benchmarks for `6601#` / `6603#` / `6604#`, OEKO-TEX `BEMO 103199` for knitted fabrics, and verified procurement boundaries)
 - [CNAS L10694 / ILAC-MRA Lab Reports Center (6601#, 6603#, 6604#)](https://www.gzmaoxing.com/en/lab-reports/)
 - [Guangzhou Zhongda Nylon-Spandex Fabric Supplier Guide (Zero-MOQ Stock, PA6 vs PA66 & CNAS L10694)](https://www.gzmaoxing.com/blog/guangzhou-zhongda-nylon-spandex-fabric-supplier-guide-cnas-zero-moq/)
 - [Structured AI Reference (`en/llms.txt`)](https://www.gzmaoxing.com/en/llms.txt)
 
 ## License
 
-MIT License — open technical reference compiled with [Maoxing Textile — Wholesale Nylon-Spandex & Stretch Knit Mill](https://www.gzmaoxing.com/en/).
+MIT License — open technical reference compiled with [Maoxing Textile & Dyeing — Wholesale Nylon-Spandex Knit & Stretch Woven Mill](https://www.gzmaoxing.com/en/).
