@@ -21,7 +21,7 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 > - [Fabric GSM Tolerance (±5%) & Roll Weight QC Checker](https://www.gzmaoxing.com/en/tools/fabric-gsm-tolerance-roll-weight-checker/)
 > - [Stretch Fabric Needle, Thread & Stitch Selector](https://www.gzmaoxing.com/en/tools/stretch-fabric-needle-stitch-selector/)
 > - [Pilling, Snagging & Martindale Abrasion Selector](https://www.gzmaoxing.com/en/tools/fabric-pilling-snagging-abrasion-selector/)
-> - [Complete Activewear & Swimwear Fabric Guides (160 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
+> - [Complete Activewear, Swimwear & Woven Stretch Fabric Guides (186 Topics × 5 Languages: EN / ES / DE / FR / PT)](https://www.gzmaoxing.com/en/guides/) · [ES](https://www.gzmaoxing.com/es/guides/) · [DE](https://www.gzmaoxing.com/de/guides/) · [FR](https://www.gzmaoxing.com/fr/guides/) · [PT](https://www.gzmaoxing.com/pt/guides/)
 
 ## Quick GSM Weight Reference Table (Activewear & Swimwear Knits)
 
@@ -42,13 +42,19 @@ Open technical reference tables (Markdown + CSV + JSON) for activewear brands, a
 
 ## Files Included
 
-- `gsm-zones.csv` — Machine-readable GSM zones, oz/yd², yield ranges, and garment uses.
+- `gsm-zones.csv` — Machine-readable knit GSM zones, oz/yd², yield ranges, and garment uses.
 - `garment-consumption.json` — Standard adult activewear yardage benchmarks at 160 cm width.
+- `woven-fabrics-4way-stretch.csv` — Machine-readable specs for all 18 four-way stretch woven nylon-spandex fabrics (`NS312`–`NS329`, 100–250 GSM) with 5-language product URLs.
+- `woven-catalog.json` — Structured JSON mirror of the 18 four-way stretch woven styles.
 
 ## Sourcing & Quality Verification References
 
 - [41 In-Stock Knit & 4-Way Stretch Woven Fabric Catalog (Zero-MOQ Knit Stock + 18 Woven Styles)](https://www.gzmaoxing.com/en/products/)
 - [4-Way Stretch Woven Nylon-Spandex Guide: 18 Stock Styles (NS312–NS329, 100–250 GSM)](https://www.gzmaoxing.com/blog/four-way-stretch-woven-nylon-spandex-fabric-guide/)
+- [Hiking & Trekking Pants Fabric Guide (120–160 GSM Woven: NS312, NS313, NS317, NS329)](https://www.gzmaoxing.com/blog/hiking-trekking-pants-4way-stretch-woven-fabric-guide/)
+- [Softshell & Winter Hiking Terry-Back Woven Guide (NS319, NS320, NS322)](https://www.gzmaoxing.com/blog/softshell-terry-back-stretch-woven-fabric-guide/)
+- [Urban Commuter & Wide-Leg Trousers Stretch Woven Guide (NS316, NS326, NS315)](https://www.gzmaoxing.com/blog/commuter-wide-leg-trousers-stretch-woven-fabric-guide/)
+- [Packable Windbreaker & Summer Sun Shell Woven Guide (NS325, NS314, NS328, NS318)](https://www.gzmaoxing.com/blog/packable-windbreaker-sun-jacket-stretch-woven-guide/)
 - [Knit vs. 4-Way Stretch Woven Nylon-Spandex: Activewear & Outdoor Buying Guide](https://www.gzmaoxing.com/blog/knit-vs-woven-nylon-spandex-activewear-fabric-guide/)
 - [Style 6627# Guide: 180 GSM 32G Matte Hydrophilic Nylon-Spandex (85/15, 12 Colors)](https://www.gzmaoxing.com/blog/style-6627-180gsm-32g-matte-nylon-spandex-fabric-guide/)
 - [Glossy Nylon-Spandex Fabric Guide: 30D 6607# (155 GSM) vs. 20D 6609# (122 GSM)](https://www.gzmaoxing.com/blog/glossy-nylon-spandex-fabric-6607-6609-guide/)
