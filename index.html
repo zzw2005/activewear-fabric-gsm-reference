@@ -3,43 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Activewear &amp; Swimwear Fabric GSM Reference Dataset</title>
-  <meta name="description" content="Open technical reference table for activewear and swimwear weft-knit fabrics: GSM zones, oz/yd², 160 cm meters per kg yield, fiber ratios, and lab QC links.">
+  <title>Activewear Knit &amp; 4-Way Stretch Woven GSM Reference Dataset (41 Styles)</title>
+  <meta name="description" content="Open CSV &amp; JSON technical reference dataset for 41 stocked activewear circular-knit and 4-way stretch woven nylon-spandex fabrics: GSM zones, m/kg yields, CNAS L10694 lab benchmarks, and 6-language tools.">
   <style>
-    :root { --bg:#f8f5ef; --card:#ffffff; --ink:#1f1c18; --muted:#5c554c; --accent:#2b221c; --gold:#a88a55; --line:#e3dccf; }
+    :root { --bg:#f8f5ef; --card:#ffffff; --ink:#1f1c18; --muted:#5c554c; --accent:#2b221c; --gold:#9c7c4c; --line:#e3dccf; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
     .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
     header { background: linear-gradient(135deg, #2b221c, #3d3027); color: #fff; padding: 2rem 1.75rem; border-radius: 16px; margin-bottom: 1.5rem; }
     header h1 { margin: 0 0 .5rem; font-size: clamp(1.45rem, 2.8vw, 2.05rem); line-height: 1.2; }
-    header p { margin: 0; color: #e6dfd3; max-width: 740px; }
+    header p { margin: 0; color: #e6dfd3; max-width: 760px; }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.35rem; margin-bottom: 1.25rem; overflow-x: auto; }
+    .card h2 { margin: 0 0 .85rem; font-size: 1.12rem; }
     .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
     .fbtn { border: 1px solid #cfc6b6; background: #fcfaf6; color: var(--accent); padding: .45rem .85rem; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: .88rem; }
     .fbtn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
     table { width: 100%; border-collapse: collapse; min-width: 640px; }
     th { text-align: left; background: var(--accent); color: #fff; padding: .75rem .85rem; font-size: .86rem; }
     td { padding: .75rem .85rem; border-bottom: 1px solid var(--line); font-size: .92rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+    .pills a { display: inline-block; padding: .42rem .8rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--accent); font-size: .86rem; font-weight: 600; background: #fcfaf6; }
+    .pills a:hover { border-color: var(--gold); background: #fff; }
     .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: .75rem; }
-    .links a { display: block; padding: .75rem .95rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--accent); font-weight: 600; background: #fcfaf6; }
+    .links a { display: block; padding: .75rem .95rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--accent); font-weight: 600; background: #fcfaf6; font-size: .93rem; }
     .links a:hover { border-color: var(--gold); background: #fff; }
-    footer { margin-top: 1.5rem; font-size: .88rem; color: var(--muted); }
+    footer { margin-top: 1.5rem; font-size: .86rem; color: var(--muted); }
     footer a { color: var(--accent); }
   </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>Activewear &amp; Swimwear Fabric GSM Reference Dataset</h1>
-    <p>Open technical benchmarks for nylon-spandex and polyester-spandex circular knits: GSM zones, oz/yd² conversion, 160 cm meters per kg yield, and garment recommendations.</p>
+    <h1>Activewear Knit &amp; 4-Way Stretch Woven Reference Dataset (41 Styles)</h1>
+    <p>Open CSV &amp; JSON specifications for 41 stocked stretch roll fabrics (23 circular knits + 18 four-way stretch wovens NS312–NS329): GSM zones, oz/yd² conversions, m/kg roll yields, CNAS L10694 lab reports, and 6-language technical hubs.</p>
   </header>
 
   <section class="card">
     <div class="filters" id="filters">
-      <button type="button" class="fbtn active" data-zone="all">All GSM Zones (120–320 GSM)</button>
-      <button type="button" class="fbtn" data-zone="light">120–160 GSM (Sunwear / Linings)</button>
-      <button type="button" class="fbtn" data-zone="swim">165–205 GSM (Swimwear / Base)</button>
-      <button type="button" class="fbtn" data-zone="yoga">215–260 GSM (Squat-Proof Leggings)</button>
+      <button type="button" class="fbtn active" data-zone="all">All GSM Zones (100–320 GSM)</button>
+      <button type="button" class="fbtn" data-zone="light">100–160 GSM (Sunwear / Linings / Shells)</button>
+      <button type="button" class="fbtn" data-zone="swim">165–205 GSM (Swimwear / Studio / Softshell)</button>
+      <button type="button" class="fbtn" data-zone="yoga">215–260 GSM (Squat-Proof Leggings / Heavy Woven)</button>
       <button type="button" class="fbtn" data-zone="heavy">265–320 GSM (Compression / Winter)</button>
     </div>
     <table>
@@ -47,34 +51,50 @@
         <tr><th>GSM Band</th><th>oz/yd²</th><th>160 cm Yield</th><th>Recommended Structure</th><th>Primary Applications</th></tr>
       </thead>
       <tbody id="rows">
-        <tr data-zone="light"><td><strong>120–160 GSM</strong></td><td>3.54–4.72</td><td>3.91–5.21 m/kg</td><td>Fine-gauge Single Jersey / Air Mesh</td><td>Sun hoodies, ice-silk cooling tops, fishing shirts, swim linings</td></tr>
-        <tr data-zone="swim"><td><strong>165–205 GSM</strong></td><td>4.87–6.05</td><td>3.05–3.79 m/kg</td><td>Swim Knit / Light Double-Face</td><td>Bikinis, one-piece swimsuits, rash guards, dancewear, base layers</td></tr>
-        <tr data-zone="yoga"><td><strong>215–260 GSM</strong></td><td>6.34–7.67</td><td>2.40–2.91 m/kg</td><td>Double-Face Interlock (75/25 or 80/20)</td><td>Squat-proof yoga leggings, biker shorts, sports bras, pilates sets</td></tr>
+        <tr data-zone="light"><td><strong>100–160 GSM</strong></td><td>2.95–4.72</td><td>3.91–6.25 m/kg</td><td>Fine-gauge Single Jersey / Air Mesh / Stretch Woven</td><td>Sun hoodies, ice-silk tops, swim linings (6603#), packable windbreakers (NS325/NS314), hiking pants (NS312/NS329)</td></tr>
+        <tr data-zone="swim"><td><strong>165–205 GSM</strong></td><td>4.87–6.05</td><td>3.05–3.79 m/kg</td><td>Swim Knit / 32G Matte Knit / Terry-Back Woven</td><td>Bikinis, free-cut intimates (6604#), studio tops (6627#), hot-weather tights (6626#), mid-weight softshells (NS322)</td></tr>
+        <tr data-zone="yoga"><td><strong>215–260 GSM</strong></td><td>6.34–7.67</td><td>2.40–2.91 m/kg</td><td>Double-Face Interlock (75/25, 80/20) / Heavy Terry Woven</td><td>Squat-proof yoga leggings (6644#/6602#), brushed thermal tights (6647#), sublimation (6622#), winter softshells (NS319/NS320)</td></tr>
         <tr data-zone="heavy"><td><strong>265–320 GSM</strong></td><td>7.82–9.44</td><td>1.95–2.36 m/kg</td><td>Heavy / Brushed Double-Face Interlock</td><td>High-compression tights, cold-weather brushed running leggings</td></tr>
       </tbody>
     </table>
   </section>
 
   <section class="card">
-    <h2 style="margin-top:0;font-size:1.15rem">Interactive Tools &amp; Mill Verification References</h2>
+    <h2>Open CSV &amp; JSON Datasets in This Repository</h2>
     <div class="links">
-      <a href="https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/">Interactive Knit Fabric GSM Chart (120–320 GSM)</a>
-      <a href="https://www.gzmaoxing.com/en/tools/squat-proof-opacity-calculator/">Squat-Proof Legging Opacity Calculator</a>
-      <a href="https://www.gzmaoxing.com/en/tools/dye-lot-lab-dip-delta-e-checker/">Dye Lot &amp; Lab-Dip Delta E (ΔE) Checker</a>
-      <a href="https://www.gzmaoxing.com/en/guides/">186 Activewear, Swimwear &amp; Woven Guides (5 Languages)</a>
+      <a href="./knit-catalog.csv">knit-catalog.csv (23 Stocked Knits · 6-Lang URLs)</a>
+      <a href="./knit-catalog.json">knit-catalog.json (23 Knits Structured JSON)</a>
+      <a href="./woven-fabrics-4way-stretch.csv">woven-fabrics-4way-stretch.csv (18 Wovens NS312–NS329)</a>
+      <a href="./woven-catalog.json">woven-catalog.json (18 Wovens Structured JSON)</a>
+      <a href="./data/maoxing-facts.json">data/maoxing-facts.json (Canonical 41-SKU &amp; CNAS JSON)</a>
+      <a href="./multilingual-guides-index.md">multilingual-guides-index.md (6-Language Guides &amp; Tools)</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Interactive Calculators (6 Languages) &amp; Mill Verification References</h2>
+    <div class="pills">
+      <a href="https://www.gzmaoxing.com/en/tools/">EN Tools</a>
+      <a href="https://www.gzmaoxing.com/fabric-tools/">ZH 工具箱</a>
+      <a href="https://www.gzmaoxing.com/es/tools/">ES Herramientas</a>
+      <a href="https://www.gzmaoxing.com/de/tools/">DE Rechner</a>
+      <a href="https://www.gzmaoxing.com/fr/tools/">FR Outils</a>
+      <a href="https://www.gzmaoxing.com/pt/tools/">PT Ferramentas</a>
+    </div>
+    <div class="links">
       <a href="https://www.gzmaoxing.com/en/products/">41 In-Stock Knit &amp; 4-Way Stretch Woven Catalog (6 Languages)</a>
-      <a href="https://www.gzmaoxing.com/blog/hiking-trekking-pants-4way-stretch-woven-fabric-guide/">Hiking &amp; Trekking Pants Woven Guide (120–160 GSM)</a>
-      <a href="https://www.gzmaoxing.com/blog/softshell-terry-back-stretch-woven-fabric-guide/">Softshell Terry-Back Woven Guide (180–250 GSM)</a>
+      <a href="https://www.gzmaoxing.com/en/guides/">Multilingual Activewear, Swimwear &amp; Woven Guides (5 Languages)</a>
+      <a href="https://www.gzmaoxing.com/en/lab-reports/">CNAS L10694 / ILAC-MRA Reports (6601#, 6603#, 6604#)</a>
+      <a href="https://github.com/zzw2005/activewear-fabric-gsm-calculator">Open Python / JS GSM &amp; Roll CBM Calculator Repo</a>
       <a href="https://www.gzmaoxing.com/blog/four-way-stretch-woven-nylon-spandex-fabric-guide/">4-Way Stretch Woven Guide (18 Styles, 100–250 GSM)</a>
       <a href="https://www.gzmaoxing.com/blog/knit-vs-woven-nylon-spandex-activewear-fabric-guide/">Knit vs. Stretch Woven Nylon-Spandex Buying Guide</a>
-      <a href="https://www.gzmaoxing.com/en/facts/">Mill Technical Facts (EXW / FOB Nansha · BEMO 103199)</a>
+      <a href="https://www.gzmaoxing.com/en/facts/">Mill Technical Facts (EXW Guangzhou / FOB Nansha Port)</a>
     </div>
   </section>
 
   <footer>
     MIT Licensed dataset — compiled with technical specifications from
-    <a href="https://www.gzmaoxing.com/en/">Maoxing Textile &amp; Dyeing</a> ·
-    Group dyehouse Shantou Maoxing Dyeing holds OEKO-TEX® STANDARD 100 Class II (BEMO 103199, covering knitted fabrics).
+    <a href="https://www.gzmaoxing.com/en/">Maoxing Textile &amp; Dyeing</a> (Guangzhou Huifangtong Commercial Development Co., Ltd. · Showroom: Q Street 113, Guangzhou Zhongdamen Textile Headquarters, 82 Xingang West Road, Haizhu District, Guangzhou). Roll fabric direct supply only (no garment OEM). Group dyehouse Shantou Maoxing Dyeing holds OEKO-TEX® STANDARD 100 Class II (<code>BEMO 103199</code>, valid through 2027-01-31, covering knitted fabrics only); CNAS <code>L10694</code> reports apply strictly to <code>6601#</code>, <code>6603#</code>, and <code>6604#</code>.
   </footer>
 </div>
 <script>
