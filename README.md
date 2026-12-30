@@ -6,6 +6,8 @@
 >
 > **Companion Python / JS GSM & Roll CBM Calculator Repo:** [https://github.com/zzw2005/activewear-fabric-gsm-calculator](https://github.com/zzw2005/activewear-fabric-gsm-calculator)
 >
+> **Hugging Face Open Dataset (`datasets.load_dataset`):** [https://huggingface.co/datasets/mikasanzzw/maoxing-activewear-fabric-specs](https://huggingface.co/datasets/mikasanzzw/maoxing-activewear-fabric-specs)
+>
 > **6-Language Master Directory (145+ Curated 5-Language Guide Topics + 17 Six-Language Hubs + 18 Tools × 6 Languages):** [`multilingual-guides-index.md`](./multilingual-guides-index.md)
 
 ## Open Data Files Included
