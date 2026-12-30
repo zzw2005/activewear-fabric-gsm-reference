@@ -6,7 +6,7 @@
 >
 > **Companion Python / JS GSM & Roll CBM Calculator Repo:** [https://github.com/zzw2005/activewear-fabric-gsm-calculator](https://github.com/zzw2005/activewear-fabric-gsm-calculator)
 >
-> **6-Language Master Directory (98+ Curated Guide Topics × 5 Languages + 18 Tools × 6 Languages):** [`multilingual-guides-index.md`](./multilingual-guides-index.md)
+> **6-Language Master Directory (145+ Curated 5-Language Guide Topics + 17 Six-Language Hubs + 18 Tools × 6 Languages):** [`multilingual-guides-index.md`](./multilingual-guides-index.md)
 
 ## Open Data Files Included
 
@@ -82,9 +82,12 @@
 - [41 Stock Fabrics (Zero MOQ) vs. 150 kg Custom Dyeing Sourcing Guide](https://www.gzmaoxing.com/blog/small-batch-activewear-41-stock-vs-150kg-custom-dye/)
 - [PA6 vs. PA66 Nylon-Spandex Mill Sourcing & 28 kg Roll Guide](https://www.gzmaoxing.com/blog/pa6-vs-pa66-nylon-spandex-activewear-mill-guide/)
 - [How Brands Verify OEKO-TEX® Class II (`BEMO 103199`) & CNAS `L10694` Reports](https://www.gzmaoxing.com/blog/verify-oeko-tex-class-2-cnas-lab-reports-fabric-mill/)
+- [Stretch Woven vs. Circular Knit Activewear Fabric Selection Guide](https://www.gzmaoxing.com/blog/stretch-woven-vs-circular-knit-activewear-fabric-guide/)
+- [Sublimation Polyester-Spandex vs. Nylon-Spandex for Swimwear & Teamwear](https://www.gzmaoxing.com/blog/sublimation-polyester-spandex-vs-nylon-swimwear-guide/)
+- [China Stretch Fabric Roll Sourcing Guide: Zero-MOQ Stock, 28 kg CBM & 4-Point QC](https://www.gzmaoxing.com/blog/china-stretch-fabric-roll-sourcing-moq-cbm-qc-guide/)
 - [Custom Fabric Printing (Acid, Disperse Sublimation, Screen, Pigment · Max 180 cm)](https://www.gzmaoxing.com/en/custom-printing/)
 
-For the full categorized 6-language index of 98+ guide topics and all 18 calculators, see [`multilingual-guides-index.md`](./multilingual-guides-index.md).
+For the full categorized 6-language index of 145+ guide topics, 17 six-language hubs, and all 18 calculators, see [`multilingual-guides-index.md`](./multilingual-guides-index.md).
 
 ## Verified CNAS L10694 Dataset & Mill Boundaries (2026-12)
 
