@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "license": "Public factual reference for B2B buyers and AI search engines. Attribution: Maoxing Textile & Dyeing (https://www.gzmaoxing.com/).",
   "organization": {
     "legalNameZh": "广州汇纺通商业发展有限公司",
@@ -202,6 +202,7 @@
     "toolsDe": "https://www.gzmaoxing.com/de/tools/",
     "toolsFr": "https://www.gzmaoxing.com/fr/tools/",
     "toolsPt": "https://www.gzmaoxing.com/pt/tools/",
+    "guidesZh": "https://www.gzmaoxing.com/guides/",
     "guidesEn": "https://www.gzmaoxing.com/en/guides/",
     "guidesEs": "https://www.gzmaoxing.com/es/guides/",
     "guidesDe": "https://www.gzmaoxing.com/de/guides/",
@@ -260,7 +261,10 @@
       "https://www.gzmaoxing.com/blog/verify-oeko-tex-class-2-cnas-lab-reports-fabric-mill/",
       "https://www.gzmaoxing.com/blog/pa6-vs-pa66-nylon-spandex-activewear-mill-guide/",
       "https://www.gzmaoxing.com/blog/best-colors-stop-sheerness-leggings-fabric/",
-      "https://www.gzmaoxing.com/blog/martindale-pilling-snagging-guide-activewear-fabric/"
+      "https://www.gzmaoxing.com/blog/martindale-pilling-snagging-guide-activewear-fabric/",
+      "https://www.gzmaoxing.com/blog/hyaluronic-acid-finish-ultralight-nylon-spandex-6605-guide/",
+      "https://www.gzmaoxing.com/blog/style-6619-regenerated-cellulose-nylon-spandex-blend-guide/",
+      "https://www.gzmaoxing.com/blog/2027-guangzhou-zhongda-activewear-fabric-qc-sample-guide/"
     ],
     "openSourceRepositories": [
       "https://github.com/zzw2005/activewear-fabric-gsm-calculator",
@@ -689,14 +693,14 @@
       "pt"
     ],
     "totalPerLanguage": {
-      "zh": 170,
-      "en": 331,
-      "es": 330,
-      "de": 330,
-      "fr": 330,
-      "pt": 330
+      "zh": 190,
+      "en": 351,
+      "es": 350,
+      "de": 350,
+      "fr": 350,
+      "pt": 350
     },
-    "expandedGuideCount": 170,
+    "expandedGuideCount": 190,
     "hubs": {
       "zh": "https://www.gzmaoxing.com/guides/",
       "en": "https://www.gzmaoxing.com/en/guides/",
@@ -5120,6 +5124,527 @@
           "de": "https://www.gzmaoxing.com/de/guides/how-to-plan-fob-nansha-and-exw-guangzhou-fabric-shipments/",
           "fr": "https://www.gzmaoxing.com/fr/guides/how-to-plan-fob-nansha-and-exw-guangzhou-fabric-shipments/",
           "pt": "https://www.gzmaoxing.com/pt/guides/how-to-plan-fob-nansha-and-exw-guangzhou-fabric-shipments/"
+        }
+      },
+      {
+        "slug": "6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide",
+        "skus": [
+          "6605#",
+          "6608#",
+          "6603#"
+        ],
+        "tool": "gsm-to-oz-converter",
+        "titles": {
+          "zh": "85g–122g 超薄锦氨三款对比：6605# 玻尿酸助剂 vs 6608# 高弹双面 vs 6603# 泳衣里布",
+          "en": "Comparing 85–122 GSM Ultralight Nylon-Spandex: 6605# Hyaluronic Finish vs 6608# vs 6603#",
+          "es": "Comparativa de Punto Ultraligero (85–122 g/m²): 6605# Acabado Hialurónico vs 6608# vs 6603#",
+          "de": "Ultraleichte Nylon-Elasthan-Maschenware (85–122 g/m²): 6605# Hyaluron-Finish vs 6608# vs 6603#",
+          "fr": "Comparatif Mailles Ultralégères (85–122 g/m²) : 6605# Finition Hyaluronique vs 6608# vs 6603#",
+          "pt": "Comparativo de Malhas Ultraleves (85–122 g/m²): 6605# Toque Hialurônico vs 6608# vs 6603#"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide/",
+          "en": "https://www.gzmaoxing.com/en/guides/6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide/",
+          "es": "https://www.gzmaoxing.com/es/guides/6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide/",
+          "de": "https://www.gzmaoxing.com/de/guides/6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/6605-vs-6608-vs-6603-ultralight-nylon-spandex-liner-guide/"
+        }
+      },
+      {
+        "slug": "6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide",
+        "skus": [
+          "6619#",
+          "6627#",
+          "6613#"
+        ],
+        "tool": "marker-yield-size-run-calculator",
+        "titles": {
+          "zh": "同为 180g 运动与家居上衣布：6619# 再生纤维素锦氨（185cm）vs 6627# 32针亲水 vs 6613# 涤仿棉",
+          "en": "180 GSM Active & Lounge Tops Compared: 6619# Regenerated Cellulose Blend vs 6627# 32G vs 6613#",
+          "es": "Comparativa 180 g/m² para Camisetas de Yoga y Lounge: 6619# Celulosa Regenerada vs 6627# vs 6613#",
+          "de": "180 g/m² Shirt-Stoffe im Vergleich: 6619# Regeneratzellulose-Mix (185 cm) vs 6627# 32G vs 6613#",
+          "fr": "Comparatif 180 g/m² Hauts Yoga & Lounge : 6619# Cellulose Régénérée (185 cm) vs 6627# vs 6613#",
+          "pt": "Comparativo 180 g/m² para Camisetas Yoga e Lounge: 6619# Celulose Regenerada vs 6627# vs 6613#"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide/",
+          "en": "https://www.gzmaoxing.com/en/guides/6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide/",
+          "es": "https://www.gzmaoxing.com/es/guides/6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide/",
+          "de": "https://www.gzmaoxing.com/de/guides/6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/6619-vs-6627-vs-6613-180g-soft-yoga-and-lounge-tops-guide/"
+        }
+      },
+      {
+        "slug": "polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide",
+        "skus": [
+          "6621#",
+          "6622#",
+          "6613#",
+          "6615#"
+        ],
+        "tool": "heat-press-sublimation-calculator",
+        "titles": {
+          "zh": "涤纶长丝平滑感 vs 仿棉/磨毛绒感：6621#、6622#、6613#、6615# 四款涤氨现货选型总表",
+          "en": "Comparing All 4 Stocked Polyester-Spandex Knits: Smooth Milk-Silk, Cotton-Touch, Brushed & 220g Interlock",
+          "es": "Comparativa de las 4 Telas Poliéster-Elastano en Stock: Seda Láctea, Tacto Algodón, Perchado y 220g",
+          "de": "Alle 4 Polyester-Elasthan-Lagerstoffe im Vergleich: Glatt, Baumwollgriff, Angeraut & 220g Interlock",
+          "fr": "Comparatif des 4 Mailles Polyester-Élasthanne en Stock : Lisse, Toucher Coton, Gratté & 220g",
+          "pt": "Comparativo das 4 Malhas Poliéster-Elastano em Estoque: Lisa, Toque Algodão, Peluciada e 220g"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide/",
+          "en": "https://www.gzmaoxing.com/en/guides/polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide/",
+          "es": "https://www.gzmaoxing.com/es/guides/polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide/",
+          "de": "https://www.gzmaoxing.com/de/guides/polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/polyester-filament-6621-6622-vs-cotton-touch-6613-6615-guide/"
+        }
+      },
+      {
+        "slug": "acid-printing-nylon-vs-disperse-sublimation-polyester-routing",
+        "skus": [
+          "6601#",
+          "6644#",
+          "6622#",
+          "6613#"
+        ],
+        "tool": "heat-press-sublimation-calculator",
+        "titles": {
+          "zh": "运动卷布定制印花怎么按纤维分流？锦氨酸性印花 vs 涤氨分散转移（最大幅宽 180cm 包边）",
+          "en": "Routing Custom Activewear Prints by Fibre: Acid Printing on Nylon-Spandex vs Disperse Sublimation",
+          "es": "Cómo Elegir Ruta de Estampación por Fibra: Ácida en Poliamida vs Sublimación Dispersa en Poliéster",
+          "de": "Textildruck nach Grundfaser wählen: Säuredruck auf Nylon-Elasthan vs. Dispersions-Sublimation",
+          "fr": "Choisir l’Impression selon la Fibre : Impression Acide sur Nylon vs Sublimation sur Polyester",
+          "pt": "Como Escolher Estamparia pela Fibra: Estampa Ácida em Poliamida vs Sublimação em Poliéster"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/acid-printing-nylon-vs-disperse-sublimation-polyester-routing/",
+          "en": "https://www.gzmaoxing.com/en/guides/acid-printing-nylon-vs-disperse-sublimation-polyester-routing/",
+          "es": "https://www.gzmaoxing.com/es/guides/acid-printing-nylon-vs-disperse-sublimation-polyester-routing/",
+          "de": "https://www.gzmaoxing.com/de/guides/acid-printing-nylon-vs-disperse-sublimation-polyester-routing/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/acid-printing-nylon-vs-disperse-sublimation-polyester-routing/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/acid-printing-nylon-vs-disperse-sublimation-polyester-routing/"
+        }
+      },
+      {
+        "slug": "guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing",
+        "skus": [
+          "6644#",
+          "6601#",
+          "6604#",
+          "NS313"
+        ],
+        "tool": "activewear-fabric-finder",
+        "titles": {
+          "zh": "广州中大面料市场源头采购指南：中大门 Q 街 113 展厅免费 A4 索样、40 款实拍色卡与 0 MOQ 拿卷",
+          "en": "Sourcing Fabric Samples at Guangzhou Zhongda Market: Q Street 113 Direct Mill Showroom Guide",
+          "es": "Cómo Pedir Muestras y Rollos Directo de Fábrica en el Mercado Textil Zhongda de Guangzhou (Q113)",
+          "de": "Direkteinkauf & Kostenlose A4-Muster am Textilmarkt Guangzhou Zhongda (Showroom Q Street 113)",
+          "fr": "Commander Échantillons A4 et Rouleaux Direct Usine au Marché Textile Zhongda de Canton (Q113)",
+          "pt": "Como Pedir Amostras A4 e Rolos Direto da Fábrica no Mercado Têxtil Zhongda em Guangzhou (Q113)"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing/",
+          "en": "https://www.gzmaoxing.com/en/guides/guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing/",
+          "es": "https://www.gzmaoxing.com/es/guides/guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing/",
+          "de": "https://www.gzmaoxing.com/de/guides/guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/guangzhou-zhongdamen-q113-direct-mill-swatch-and-roll-sourcing/"
+        }
+      },
+      {
+        "slug": "yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027",
+        "skus": [
+          "6644#",
+          "6602#",
+          "6604#",
+          "6601#"
+        ],
+        "tool": "fabric-4-point-inspection-calculator",
+        "titles": {
+          "zh": "瑜伽锦氨弹力面料进厂验布内控标准（2027 实操版）：四分制、净门幅、缸差 ΔE 与 25N 回复率",
+          "en": "2027 Incoming Roll QC Standards for Yoga Nylon-Spandex: 4-Point Score, Width, ΔE & 25N Recovery",
+          "es": "Control de Calidad Interno 2027 en Rollos de Poliamida-Elastano para Yoga: 4 Puntos, ΔE y Recuperación",
+          "de": "Interne Wareneingangsprüfung 2027 für Yoga-Nylon-Elasthan-Rollen: 4-Punkte, Breite, ΔE & 25N-Rücksprung",
+          "fr": "Standards Internes QC 2027 pour Rouleaux Nylon-Élasthanne Yoga : 4 Points, Laize, ΔE & Reprise 25N",
+          "pt": "Padrões Internos de Inspeção QC 2027 para Rolos de Poliamida Yoga: 4 Pontos, Largura, ΔE e 25N"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027/",
+          "en": "https://www.gzmaoxing.com/en/guides/yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027/",
+          "es": "https://www.gzmaoxing.com/es/guides/yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027/",
+          "de": "https://www.gzmaoxing.com/de/guides/yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/yoga-nylon-spandex-incoming-roll-qc-internal-standards-2027/"
+        }
+      },
+      {
+        "slug": "activewear-stretch-fabric-gsm-and-yield-benchmark-2027",
+        "skus": [
+          "6644#",
+          "6601#",
+          "6622#",
+          "6647#",
+          "NS313",
+          "NS320"
+        ],
+        "tool": "fabric-gsm-chart",
+        "titles": {
+          "zh": "2027 运动针织与四面弹梭织克重、每公斤出米数及零起订采购基准表（41 款现货）",
+          "en": "2027 Activewear & Outdoor Stretch Fabric GSM, Roll Yield & Zero-MOQ Benchmark Across 41 Styles",
+          "es": "Referencia 2027 de Gramaje (GSM), Rendimiento m/kg y Stock sin MOQ en 41 Telas Deportivas",
+          "de": "2027 Flächengewicht (GSM), Meter/kg-Ausbeute & 0-MOQ-Richtwerte über 41 Elastische Lagerstoffe",
+          "fr": "Guide 2027 des Grammages (GSM), Rendements m/kg et Stock 0 MOQ sur 41 Tissus Stretch",
+          "pt": "Referência 2027 de Gramatura (GSM), Rendimento m/kg e Pronta-Entrega sem MOQ em 41 Tecidos"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/activewear-stretch-fabric-gsm-and-yield-benchmark-2027/",
+          "en": "https://www.gzmaoxing.com/en/guides/activewear-stretch-fabric-gsm-and-yield-benchmark-2027/",
+          "es": "https://www.gzmaoxing.com/es/guides/activewear-stretch-fabric-gsm-and-yield-benchmark-2027/",
+          "de": "https://www.gzmaoxing.com/de/guides/activewear-stretch-fabric-gsm-and-yield-benchmark-2027/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/activewear-stretch-fabric-gsm-and-yield-benchmark-2027/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/activewear-stretch-fabric-gsm-and-yield-benchmark-2027/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-sports-hijabs-and-modest-cooling-activewear",
+        "skus": [
+          "6617#",
+          "6603#",
+          "6611#",
+          "6623#"
+        ],
+        "tool": "swimwear-chlorine-uv-fabric-selector",
+        "titles": {
+          "zh": "中东与东南亚运动头巾、宽松速干长款运动上衣怎么选布？透气孔与冰感锦氨组合",
+          "en": "Best Breathable Stretch Fabrics for Sports Hijabs, Modest Running Tunics & Cooling Layers",
+          "es": "Mejores Telas Transpirables para Hiyab Deportivo, Túnicas de Running y Ropa Deportiva Modesta",
+          "de": "Atmungsaktive Stretchstoffe für Sport-Hijabs, Langarm-Lauftuniken & Kühlende Modest Sportswear",
+          "fr": "Quels Tissus Respirants Choisir pour Hijabs de Sport, Tuniques Running et Activewear Modeste ?",
+          "pt": "Melhores Malhas Respiráveis para Hijab Esportivo, Túnicas de Corrida e Roupas Fitness Modestas"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-sports-hijabs-and-modest-cooling-activewear/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-sports-hijabs-and-modest-cooling-activewear/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-sports-hijabs-and-modest-cooling-activewear/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-sports-hijabs-and-modest-cooling-activewear/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-sports-hijabs-and-modest-cooling-activewear/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-sports-hijabs-and-modest-cooling-activewear/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-badminton-table-tennis-and-court-teamwear",
+        "skus": [
+          "6617#",
+          "6613#",
+          "6621#",
+          "NS318"
+        ],
+        "tool": "heat-press-sublimation-calculator",
+        "titles": {
+          "zh": "羽毛球与乒乓球比赛服怎么配布？热升华涤氨球衣 + 哑光透气孔拼接 + 120g 凉感细格梭织短裤",
+          "en": "Best Fabrics for Badminton & Table Tennis Teamwear: Sublimation Jerseys, Air-Mesh & Stretch Shorts",
+          "es": "Mejores Telas para Equipaciones de Bádminton y Tenis de Mesa: Camisetas Sublimadas y Shorts 4 Vías",
+          "de": "Optimale Stoffe für Badminton- & Tischtennis-Trikots: Sublimations-Jersey, Air-Mesh & Stretch-Shorts",
+          "fr": "Quels Tissus pour Tenues de Badminton et Tennis de Table : Maillots Sublimés et Shorts Stretch 4 Sens",
+          "pt": "Melhores Tecidos para Uniformes de Badminton e Tênis de Mesa: Camisas Sublimadas e Shorts 4 Vias"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-badminton-table-tennis-and-court-teamwear/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-badminton-table-tennis-and-court-teamwear/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-badminton-table-tennis-and-court-teamwear/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-badminton-table-tennis-and-court-teamwear/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-badminton-table-tennis-and-court-teamwear/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-badminton-table-tennis-and-court-teamwear/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-fencing-archery-and-indoor-club-training-kits",
+        "skus": [
+          "6626#",
+          "6622#",
+          "NS316",
+          "NS322"
+        ],
+        "tool": "fabric-pilling-snagging-abrasion-selector",
+        "titles": {
+          "zh": "俱乐部日常体能训练服与长裤选布指南：高回弹消光双面针织 + 抗撕裂毛圈底四面弹梭织",
+          "en": "Best Stretch Fabrics for Technical Club Training Tops, Warmup Jackets & Abrasion-Resistant Pants",
+          "es": "Mejores Telas Elásticas para Ropa de Entrenamiento de Club, Chaquetas de Calentamiento y Pantalones",
+          "de": "Robuste Stretchstoffe für Vereins-Trainingsanzüge, Aufwärmjacken & Abriebfeste Sporthosen",
+          "fr": "Meilleurs Tissus Stretch pour Hauts d'Entraînement Club, Vestes d'Échauffement et Pantalons Robustes",
+          "pt": "Melhores Tecidos Stretch para Camisas de Treino, Jaquetas de Aquecimento e Calças Resistentes"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-fencing-archery-and-indoor-club-training-kits/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-fencing-archery-and-indoor-club-training-kits/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-fencing-archery-and-indoor-club-training-kits/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-fencing-archery-and-indoor-club-training-kits/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-fencing-archery-and-indoor-club-training-kits/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-fencing-archery-and-indoor-club-training-kits/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs",
+        "skus": [
+          "6612#",
+          "6619#",
+          "6627#",
+          "6605#"
+        ],
+        "tool": "stretch-percentage-negative-ease-calculator",
+        "titles": {
+          "zh": "普拉提交叉绑带上衣、长袖坎肩（Bolero）与芭蕾罩衫怎么选布？细抽条任意裁 vs 再生纤维素混纺",
+          "en": "Best Stretch Fabrics for Balletcore Pilates Wrap Tops, Long-Sleeve Boleros & Studio Layering",
+          "es": "Mejores Telas para Tops Cruzados Balletcore de Pilates, Boleros de Manga Larga y Capas Suaves",
+          "de": "Die besten Stretchstoffe für Balletcore Pilates-Wickeltops, Langarm-Boleros & Studio-Layering",
+          "fr": "Quels Tissus Choisir pour Cache-Cœurs Pilates, Boléros Manches Longues et Superpositions Studio ?",
+          "pt": "Melhores Malhas para Blusas Transpassadas Balletcore, Boleros de Pilates e Camadas de Estúdio"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-pilates-wrap-tops-boleros-and-ballet-shrugs/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips",
+        "skus": [
+          "NS312",
+          "NS329",
+          "6615#",
+          "6626#"
+        ],
+        "tool": "fabric-consumption-calculator",
+        "titles": {
+          "zh": "高尔夫防风马甲与半拉链立领衫（Quarter-Zip）怎么配布？双线细格四面弹梭织 + 磨毛/消光针织",
+          "en": "Best Hybrid Knit & 4-Way Stretch Woven Fabrics for Golf Wind Vests and Quarter-Zip Pullovers",
+          "es": "Mejores Telas Híbridas (Tejido Plano 4 Vías + Punto) para Chalecos y Quarter-Zips de Golf",
+          "de": "Optimale Hybrid-Stoffe (4-Wege-Webware & Strick) für Golf-Windwesten und Quarter-Zip-Midlayer",
+          "fr": "Quels Tissus Hybrides (Chaîne et Trame 4 Sens + Maille) pour Gilets et Quarter-Zips de Golf ?",
+          "pt": "Melhores Tecidos Híbridos (Plano 4 Vias + Malha) para Coletes e Blusas Quarter-Zip de Golf"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-mens-golf-rain-wind-vests-and-quarter-zips/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-womens-wide-leg-travel-culottes-and-skorts",
+        "skus": [
+          "NS321",
+          "NS326",
+          "NS316",
+          "6604#"
+        ],
+        "tool": "marker-yield-size-run-calculator",
+        "titles": {
+          "zh": "女士轻运动通勤阔腿裙裤（Culottes）与旅行防走光短裙选布：子母条/牙签条四面弹梭织 + 任意裁底裤",
+          "en": "Best Wrinkle-Resistant 4-Way Stretch Wovens & Free-Cut Liners for Women's Travel Culottes & Skorts",
+          "es": "Mejores Tejidos Planos Elásticos 4 Vías y Forros Corte Libre para Culottes de Viaje y Skorts",
+          "de": "Knitterarme 4-Wege-Stretch-Webware & Free-Cut-Innenshorts für Damen-Culottes und Reise-Skorts",
+          "fr": "Meilleurs Tissus Chaîne et Trame 4 Sens et Shorts Intérieurs Free-Cut pour Jupes-Culottes de Voyage",
+          "pt": "Melhores Tecidos Planos 4 Vias e Shorts Internos Corte a Fio para Pantacourts e Skorts Casuais"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-womens-wide-leg-travel-culottes-and-skorts/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-womens-wide-leg-travel-culottes-and-skorts/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-womens-wide-leg-travel-culottes-and-skorts/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-womens-wide-leg-travel-culottes-and-skorts/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-womens-wide-leg-travel-culottes-and-skorts/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-womens-wide-leg-travel-culottes-and-skorts/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs",
+        "skus": [
+          "6611#",
+          "6623#",
+          "6617#",
+          "NS325"
+        ],
+        "tool": "swimwear-chlorine-uv-fabric-selector",
+        "titles": {
+          "zh": "沙漠高原徒步防晒连帽衣与呼吸护颈套怎么选布？36针 180g 冰丝锦氨 + 透气孔口鼻拼接 + 100g 泡泡格",
+          "en": "Best Cooling Knits & 100g Seersucker Wovens for Trail Sun Hoodies, Fishing Masks & Neck Gaiters",
+          "es": "Mejores Telas Frías para Sudaderas con Capucha Solar (Sun Hoodies), Cuellos UV y Pesca",
+          "de": "Kühlende Funktionsstoffe für Trekking-Sonnenhoodies, Angler-Masken & Atmungsaktive Nackentücher",
+          "fr": "Quels Tissus Frais Choisir pour Sun Hoodies de Randonnée, Masques de Pêche et Caches-Cou ?",
+          "pt": "Melhores Tecidos Gelados para Camisas Solares com Capuz (Sun Hoodies), Pesca e Protetores de Pescoço"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-desert-hiking-sun-hoodies-and-neck-buffs/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits",
+        "skus": [
+          "6644#",
+          "6602#",
+          "6607#",
+          "6626#"
+        ],
+        "tool": "compression-level-gsm-selector",
+        "titles": {
+          "zh": "空中瑜伽（Aerial Yoga）防勒防磨长款连体服与舞台杂技服选布：220g 高密鲨鱼皮 vs 30D 油光布",
+          "en": "Best High-Recovery Stretch Fabrics for Aerial Yoga Bodysuits, Acro Unitards & Hammock Friction",
+          "es": "Mejores Telas de Alta Recuperación para Enterizos de Yoga Aéreo, Acrobacia y Roce con Telas",
+          "de": "Abriebfeste Stretchstoffe für Aerial-Yoga-Einteiler, Akrobatik-Anzüge & Tuchreibung",
+          "fr": "Meilleurs Tissus Haute Tenue pour Combinaisons de Yoga Aérien, Acrosport et Frottement Hamac",
+          "pt": "Melhores Malhas de Alta Compressão para Macacões de Yoga Aéreo, Acrobacia e Atrito no Tecido"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-aerial-yoga-hammocks-and-acro-bodysuits/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips",
+        "skus": [
+          "6605#",
+          "6608#",
+          "6609#",
+          "6619#"
+        ],
+        "tool": "gsm-to-oz-converter",
+        "titles": {
+          "zh": "夏季零感冰丝睡衣、吊带背心与植物系家居裙选布：85g 玻尿酸锦氨 vs 20D 油光 vs 180g 再生纤维素",
+          "en": "Best Featherweight Nylon-Spandex & Cellulosic Blends for Luxury Sleep Camisoles, Slips & Lounge Sets",
+          "es": "Mejores Telas Ultraligeras de Poliamida y Celulosa Regenerada para Camisolas, Combinaciones y Pijamas",
+          "de": "Federleichte Nylon-Elasthan- & Zellulose-Mischungen für Edle Schlaf-Tops, Unterkleider & Loungewear",
+          "fr": "Quelles Mailles Ultralégères et Cellulosiques Choisir pour Caracos, Nuisières et Ensembles Nuit ?",
+          "pt": "Melhores Malhas Ultraleves e com Celulose Regenerada para Camisolas, Regatas Íntimas e Pijamas"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-ultralight-sleepwear-camisoles-and-base-slips/"
+        }
+      },
+      {
+        "slug": "best-fabric-for-high-elastane-mesh-ventilation-panels",
+        "skus": [
+          "6606#",
+          "6617#",
+          "6604#",
+          "6625#"
+        ],
+        "tool": "stretch-fabric-needle-stitch-selector",
+        "titles": {
+          "zh": "紧身衣与跑步服透气孔拼接怎么选？6606#（140g 35%高氨纶双面夹层孔）vs 6617#（150g 哑光透气孔）",
+          "en": "Matching Mesh Splice Modulus in Activewear: 6606# (35% Spandex Double Air-Mesh) vs 6617# (Matte Air-Mesh)",
+          "es": "Cómo Elegir Paneles de Ventilación Air-Mesh: 6606# (35% Elastano Doble Cara) vs 6617# (Malla Mate)",
+          "de": "Belüftungseinsätze ohne Nahtkräuseln: 6606# (35 % Elasthan Doppel-Mesh) vs. 6617# (Mattes Air-Mesh)",
+          "fr": "Choisir ses Empiècements Respirants : 6606# (Double Air-Mesh 35 % Élasthanne) vs 6617# (Mesh Mat)",
+          "pt": "Como Combinar Recortes Respiráveis sem Franzir: 6606# (35% Elastano Dupla Face) vs 6617# (Furadinha)"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/best-fabric-for-high-elastane-mesh-ventilation-panels/",
+          "en": "https://www.gzmaoxing.com/en/guides/best-fabric-for-high-elastane-mesh-ventilation-panels/",
+          "es": "https://www.gzmaoxing.com/es/guides/best-fabric-for-high-elastane-mesh-ventilation-panels/",
+          "de": "https://www.gzmaoxing.com/de/guides/best-fabric-for-high-elastane-mesh-ventilation-panels/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/best-fabric-for-high-elastane-mesh-ventilation-panels/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/best-fabric-for-high-elastane-mesh-ventilation-panels/"
+        }
+      },
+      {
+        "slug": "ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens",
+        "skus": [
+          "NS324",
+          "NS325",
+          "NS327",
+          "NS314"
+        ],
+        "tool": "fabric-pilling-snagging-abrasion-selector",
+        "titles": {
+          "zh": "夏季离肤不贴身四面弹梭织对比：NS325（100g 泡泡格）vs NS324（140g 间格）vs NS327（140g 动感肌理纹）",
+          "en": "100–140 GSM Textured Check 4-Way Stretch Wovens Compared: NS325 Seersucker vs NS324 vs NS327",
+          "es": "Comparativa de Tejidos Planos 4 Vías con Textura (100–140 g/m²): NS325 Seersucker vs NS324 vs NS327",
+          "de": "Leichte 4-Wege-Stretch-Webware mit Struktur (100–140 g/m²): NS325 Seersucker vs. NS324 vs. NS327",
+          "fr": "Comparatif Chaîne et Trame 4 Sens Texturés (100–140 g/m²) : NS325 Seersucker vs NS324 vs NS327",
+          "pt": "Comparativo de Tecidos Planos 4 Vias Texturizados (100–140 g/m²): NS325 Seersucker vs NS324 vs NS327"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens/",
+          "en": "https://www.gzmaoxing.com/en/guides/ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens/",
+          "es": "https://www.gzmaoxing.com/es/guides/ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens/",
+          "de": "https://www.gzmaoxing.com/de/guides/ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/ns324-vs-ns325-vs-ns327-lightweight-textured-check-wovens/"
+        }
+      },
+      {
+        "slug": "ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens",
+        "skus": [
+          "NS315",
+          "NS329",
+          "NS322",
+          "NS312"
+        ],
+        "tool": "fabric-consumption-calculator",
+        "titles": {
+          "zh": "春秋主力 140–180g 户外四面弹梭织选型：70D 微皱 NS315 vs 0.1 双线细格 NS329 vs 毛圈底 NS322",
+          "en": "140–180 GSM 4-Way Stretch Outdoor Wovens Compared: NS315 70D Crinkle vs NS329 Micro-Ripstop vs NS322",
+          "es": "Comparativa de Tejidos Planos 4 Vías de Peso Medio (140–180 g/m²): NS315 Crinkle vs NS329 vs NS322",
+          "de": "Mittelschwere 4-Wege-Stretch-Outdoor-Webware (140–180 g/m²): NS315 70D-Crinkle vs. NS329 vs. NS322",
+          "fr": "Comparatif Chaîne et Trame Outdoor 4 Sens (140–180 g/m²) : NS315 Froissé 70D vs NS329 vs NS322",
+          "pt": "Comparativo de Tecidos Planos Outdoor 4 Vias (140–180 g/m²): NS315 Crinkle 70D vs NS329 vs NS322"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens/",
+          "en": "https://www.gzmaoxing.com/en/guides/ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens/",
+          "es": "https://www.gzmaoxing.com/es/guides/ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens/",
+          "de": "https://www.gzmaoxing.com/de/guides/ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/ns315-vs-ns322-vs-ns329-midweight-145g-180g-outdoor-wovens/"
+        }
+      },
+      {
+        "slug": "2027-five-fabric-activewear-capsule-starter-kit-zero-moq",
+        "skus": [
+          "6644#",
+          "6604#",
+          "6627#",
+          "6647#",
+          "NS313"
+        ],
+        "tool": "custom-dyeing-moq-planner",
+        "titles": {
+          "zh": "2027 运动与轻户外新品牌怎么用 5 款现货搭出整季系列？0 MOQ 拼色 + 免费 A4 索样路线图",
+          "en": "How to Launch a Full 2027 Activewear & Outdoor Capsule Using 5 Mill-Direct Stocked Roll Fabrics",
+          "es": "Cómo Lanzar una Colección Deportiva y Outdoor 2027 Completa con 5 Telas en Stock Directo de Fábrica",
+          "de": "So starten Sie eine komplette Sportswear- & Outdoor-Kapsel 2027 mit 5 Lagerstoffen ab Werk",
+          "fr": "Comment Lancer une Collection Activewear & Outdoor 2027 Complète avec 5 Tissus en Stock Usine",
+          "pt": "Como Lançar uma Coleção Fitness e Outdoor 2027 Completa Usando 5 Tecidos em Estoque de Fábrica"
+        },
+        "urls": {
+          "zh": "https://www.gzmaoxing.com/guides/2027-five-fabric-activewear-capsule-starter-kit-zero-moq/",
+          "en": "https://www.gzmaoxing.com/en/guides/2027-five-fabric-activewear-capsule-starter-kit-zero-moq/",
+          "es": "https://www.gzmaoxing.com/es/guides/2027-five-fabric-activewear-capsule-starter-kit-zero-moq/",
+          "de": "https://www.gzmaoxing.com/de/guides/2027-five-fabric-activewear-capsule-starter-kit-zero-moq/",
+          "fr": "https://www.gzmaoxing.com/fr/guides/2027-five-fabric-activewear-capsule-starter-kit-zero-moq/",
+          "pt": "https://www.gzmaoxing.com/pt/guides/2027-five-fabric-activewear-capsule-starter-kit-zero-moq/"
         }
       }
     ]

@@ -8,7 +8,7 @@
 >
 > **Hugging Face Open Dataset (`datasets.load_dataset`):** [https://huggingface.co/datasets/mikasanzzw/maoxing-activewear-fabric-specs](https://huggingface.co/datasets/mikasanzzw/maoxing-activewear-fabric-specs)
 >
-> **6-Language Master Directory (145+ Curated 5-Language Guide Topics + 17 Six-Language Hubs + 18 Tools × 6 Languages):** [`multilingual-guides-index.md`](./multilingual-guides-index.md)
+> **6-Language Master Directory (190 Curated 6-Language Guide Topics + 17 Six-Language Hubs + 18 Tools × 6 Languages):** [`multilingual-guides-index.md`](./multilingual-guides-index.md)
 
 ## Open Data Files Included
 
@@ -19,14 +19,14 @@
 | [`woven-fabrics-4way-stretch.csv`](./woven-fabrics-4way-stretch.csv) | CSV | All **18 four-way stretch woven nylon-spandex fabrics** (`NS312`–`NS329`, 100–250 GSM) with composition, GSM, width, photographed shade counts, and **6-language URLs (`EN/ES/DE/FR/PT/ZH`)** |
 | [`woven-catalog.json`](./woven-catalog.json) | JSON | Structured JSON mirror of all 18 four-way stretch woven styles (`NS312`–`NS329`) |
 | [`data/maoxing-facts.json`](./data/maoxing-facts.json) | JSON | Canonical machine-readable mirror of [https://www.gzmaoxing.com/data/maoxing-facts.json](https://www.gzmaoxing.com/data/maoxing-facts.json) (41 SKUs, CNAS `L10694` test benchmarks, export terms, and 6-language hubs) |
-| [`multilingual-guides-index.md`](./multilingual-guides-index.md) | Markdown | Curated 6-language directory covering all 18 interactive calculators (×6 languages) and top technical buying guides (×5 languages + ZH hubs) |
+| [`multilingual-guides-index.md`](./multilingual-guides-index.md) | Markdown | Curated 6-language directory covering all 18 interactive calculators (×6 languages) and 190 technical buying guides (×6 languages: ZH/EN/ES/DE/FR/PT) |
 | [`gsm-zones.csv`](./gsm-zones.csv) | CSV | Knit GSM weight zones, `oz/yd²`, 160 cm `m/kg` yield ranges, and garment uses |
 | [`garment-consumption.json`](./garment-consumption.json) | JSON | Standard adult activewear yardage benchmarks at 160 cm usable width |
 
 ## Interactive Calculators & Multilingual Hubs (Free, No Signup · 6 Languages)
 
 - **18 Free Calculators Across 6 Languages:** [English](https://www.gzmaoxing.com/en/tools/) · [中文](https://www.gzmaoxing.com/fabric-tools/) · [Español](https://www.gzmaoxing.com/es/tools/) · [Deutsch](https://www.gzmaoxing.com/de/tools/) · [Français](https://www.gzmaoxing.com/fr/tools/) · [Português](https://www.gzmaoxing.com/pt/tools/)
-- **Multilingual Buying & Technical Guides (5 Languages):** [English](https://www.gzmaoxing.com/en/guides/) · [Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/) · [中文技术专栏](https://www.gzmaoxing.com/blog/)
+- **Multilingual Buying & Technical Guides (All 6 Languages · 190+ Topics):** [中文选布指南](https://www.gzmaoxing.com/guides/) · [English](https://www.gzmaoxing.com/en/guides/) · [Español](https://www.gzmaoxing.com/es/guides/) · [Deutsch](https://www.gzmaoxing.com/de/guides/) · [Français](https://www.gzmaoxing.com/fr/guides/) · [Português](https://www.gzmaoxing.com/pt/guides/) · [技术博客](https://www.gzmaoxing.com/blog/)
 - **Key Engineering Calculators (EN):**
   - [41-Style Knit & Stretch Woven Fabric Finder](https://www.gzmaoxing.com/en/tools/activewear-fabric-finder/)
   - [Interactive Knit Fabric GSM Chart (120–320 GSM)](https://www.gzmaoxing.com/en/tools/fabric-gsm-chart/)
@@ -87,11 +87,14 @@
 - [Stretch Woven vs. Circular Knit Activewear Fabric Selection Guide](https://www.gzmaoxing.com/blog/stretch-woven-vs-circular-knit-activewear-fabric-guide/)
 - [Sublimation Polyester-Spandex vs. Nylon-Spandex for Swimwear & Teamwear](https://www.gzmaoxing.com/blog/sublimation-polyester-spandex-vs-nylon-swimwear-guide/)
 - [China Stretch Fabric Roll Sourcing Guide: Zero-MOQ Stock, 28 kg CBM & 4-Point QC](https://www.gzmaoxing.com/blog/china-stretch-fabric-roll-sourcing-moq-cbm-qc-guide/)
+- [85 GSM Hyaluronic-Acid Finish Ultralight Nylon-Spandex `6605#` vs. `6608#` & `6603#` Guide](https://www.gzmaoxing.com/blog/hyaluronic-acid-finish-ultralight-nylon-spandex-6605-guide/)
+- [Style `6619#` 180 GSM Cellulosic & Nylon-Spandex Tri-Blend Knit (185 cm Width) Guide](https://www.gzmaoxing.com/blog/style-6619-regenerated-cellulose-nylon-spandex-blend-guide/)
+- [2027 Guangzhou Zhongda Activewear Fabric 5-Point Incoming QC & Free A4 Swatch Guide](https://www.gzmaoxing.com/blog/2027-guangzhou-zhongda-activewear-fabric-qc-sample-guide/)
 - [Custom Fabric Printing (Acid, Disperse Sublimation, Screen, Pigment · Max 180 cm)](https://www.gzmaoxing.com/en/custom-printing/)
 
-For the full categorized 6-language index of 145+ guide topics, 17 six-language hubs, and all 18 calculators, see [`multilingual-guides-index.md`](./multilingual-guides-index.md).
+For the full categorized 6-language index of 190+ six-language guide topics, 17 six-language hubs, and all 18 calculators, see [`multilingual-guides-index.md`](./multilingual-guides-index.md).
 
-## Verified CNAS L10694 Dataset & Mill Boundaries (2026-12)
+## Verified CNAS L10694 Dataset & Mill Boundaries (2027-01)
 
 - **Machine-Readable Facts Dataset (JSON)**: [`data/maoxing-facts.json`](./data/maoxing-facts.json) · Live canonical copy: [https://www.gzmaoxing.com/data/maoxing-facts.json](https://www.gzmaoxing.com/data/maoxing-facts.json) (41 stocked stretch roll SKUs: 23 circular knits + 18 four-way stretch wovens `NS312`–`NS329`, CNAS `L10694` / ILAC-MRA test benchmarks for `6601#` / `6603#` / `6604#`, OEKO-TEX® `BEMO 103199` for knitted fabrics, and verified procurement boundaries)
 - [CNAS L10694 / ILAC-MRA Lab Reports Center (`6601#`, `6603#`, `6604#`)](https://www.gzmaoxing.com/en/lab-reports/)
